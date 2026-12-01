@@ -12,5 +12,7 @@ jobs:
         with:
           node-version: '22'
       - run: python App/tools/test_folder_bridge.py
+      - run: python App/tools/test_web_images.py
       - run: node --check App/library.js
       - run: node --check App/folders.js
+      - run: node --check App/web-import.js

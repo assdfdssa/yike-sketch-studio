@@ -54,7 +54,7 @@ function renderFolderDialog(){
 }
 function updateCollectionLabels(){
  const option=(value,text)=>{$('source').querySelector(`option[value="${value}"]`).textContent=text};
- option('world',`世界名画 · ${folderCounts('world')}幅`);option('builtin',`精选摄影 · ${folderCounts('photos')}张`);option('artic-local',`芝加哥艺术馆 · ${folderCounts('artic')}张`);option('my-local',`我的参考图 · ${folderCounts('mine')}张`);
+ option('world',`世界名画 · ${folderCounts('world')}幅`);option('builtin',`精选摄影 · ${folderCounts('photos')}张`);option('artic-local',`芝加哥艺术馆 · ${folderCounts('artic')}张`);option('my-local',`我的参考图 · ${folderCounts('mine')+state.local.length}张`+(state.local.length?'（含临时）':''));
  const style=$('artStyle').value;$('artStyle').replaceChildren(new Option('所有艺术风格','all'));
  const worlds=[...(window.MASTERPIECES||[]),...(window.USER_LIBRARY||[]).filter(x=>x.collection==='world')];
  for(const label of [...new Set(worlds.map(x=>x.style||'未分类'))].sort((a,b)=>a.localeCompare(b,'zh'))){$('artStyle').append(new Option(label+' · '+worlds.filter(x=>(x.style||'未分类')===label).length,label))}

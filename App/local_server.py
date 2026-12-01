@@ -3,6 +3,9 @@ import argparse,hashlib,hmac,json,mimetypes,os,secrets,subprocess,threading,time
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote,urlsplit,quote
+from web_images import WebImages
+
+WEB_IMAGES=WebImages()
 
 APP=Path(__file__).resolve().parent
 ROOT=APP.parent
@@ -74,6 +77,13 @@ def library(persist=False):
             category=next((part for part in relative.parts[:-1] if part in CATEGORIES),'静物与器物')
             ident='user-'+hashlib.sha256(relative.as_posix().encode()).hexdigest()[:24]
             item={'id':ident,'title':path.stem,'src':'../Pictures/'+quote(relative.as_posix(),safe='/'),'cat':category,'collection':collection,'medium':'未分类','style':'未分类','artist_zh':'个人图片','credit':'个人新增图片 · 本地文件','tags':[path.name,*relative.parts[:-1]],'is_user_added':True}
+            sidecar=path.with_suffix(path.suffix+'.source.json')
+            if sidecar.is_file():
+                try:
+                    metadata=json.loads(sidecar.read_text(encoding='utf-8'))
+                    for key in ('title','source','credit'):
+                        if isinstance(metadata.get(key),str):item[key]=metadata[key][:4096]
+                except (OSError,ValueError,AttributeError):pass
             extra.append(item);registry[ident]=resolved
         missing=[{'id':item['id'],'title':item['title'],'path':str(path)} for _,item,path,_ in pending.values()]
         REGISTRY.clear();REGISTRY.update(registry)
@@ -116,6 +126,10 @@ class Handler(BaseHTTPRequestHandler):
         if route=='/api/library':
             try:return self.json(library())
             except Exception as e:return self.json({'error':str(e)},500)
+        if route.startswith('/api/web-image/'):
+            try:
+                raw,kind,_=WEB_IMAGES.get(route.rsplit('/',1)[-1]);self.headers_base(200,kind,len(raw));self.wfile.write(raw);return
+            except (ValueError,OSError) as e:return self.json({'error':str(e)},400)
         if route=='/favicon.ico':return self.headers_base(204,'image/x-icon',0)
         if route=='/':route='/App/index.html'
         try:
@@ -136,10 +150,14 @@ class Handler(BaseHTTPRequestHandler):
         if self.headers.get('Content-Type','').split(';')[0]!='application/json':return self.json({'error':'请求格式不正确'},415)
         try:
             size=int(self.headers.get('Content-Length','0'))
-            if not 0<size<=4096:raise ValueError('请求大小不正确')
+            if not 0<size<=32768:raise ValueError('请求大小不正确')
             data=json.loads(self.rfile.read(size));route=urlsplit(self.path).path
             if not isinstance(data,dict):raise ValueError('请求格式不正确')
-            if not isinstance(data,dict):raise ValueError('请求格式不正确')
+            if route in ('/api/web-scan','/api/web-save'):
+                category=data.get('category')
+                if not isinstance(category,str) or category not in CATEGORIES:raise ValueError('请选择有效的图片分类')
+                if route=='/api/web-scan':return self.json(WEB_IMAGES.scan(data.get('urls'),category))
+                return self.json(WEB_IMAGES.save(data.get('ids'),category,PICTURES))
             if route=='/api/open-folder':return self.json({'ok':True,'path':open_folder(data.get('key'))})
             if route=='/api/reveal':return self.json({'ok':True,'path':reveal_image(data.get('id'))})
             if route=='/api/refresh':return self.json(library(persist=True))

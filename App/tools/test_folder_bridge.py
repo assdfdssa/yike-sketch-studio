@@ -1,8 +1,9 @@
 """Filesystem and local bridge regression checks, using isolated temporary files."""
-import hashlib,http.client,importlib.util,json,tempfile,threading,unittest
+import hashlib,http.client,importlib.util,json,tempfile,threading,unittest,sys
 from pathlib import Path
 from unittest.mock import patch
 from urllib.parse import unquote
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 spec=importlib.util.spec_from_file_location('bridge',Path(__file__).resolve().parents[1]/'local_server.py')
 bridge=importlib.util.module_from_spec(spec);spec.loader.exec_module(bridge)
 
@@ -53,5 +54,15 @@ class FolderBridgeTests(unittest.TestCase):
   self.assertEqual(self.request('GET','/Pictures/%2e%2e/%2e%2e/private.jpg')[0],404)
   self.assertEqual(self.request('GET','/App/.runtime/server.json')[0],404)
   self.assertEqual(self.request('GET','/api/status',headers={'Host':'evil.example'})[0],403)
+ def test_web_scan_preview_and_save_routes(self):
+  from unittest.mock import patch
+  with patch('web_images.fetch_public',return_value=(b'\xff\xd8\xfffixture','image/jpeg','https://example.com/photo.jpg')):
+   status,result=self.request('POST','/api/web-scan',{'urls':['https://example.com/photo.jpg'],'category':'人物动态'})
+   self.assertEqual(status,200);item=result['items'][0]
+   con=http.client.HTTPConnection('127.0.0.1',self.server.server_port,timeout=5);con.request('GET',item['src']);response=con.getresponse()
+   self.assertEqual(response.status,200);self.assertEqual(response.getheader('Content-Type'),'image/jpeg');self.assertTrue(response.read().startswith(b'\xff\xd8\xff'));con.close()
+   status,saved=self.request('POST','/api/web-save',{'ids':[item['id']],'category':'人物动态'});self.assertEqual(status,200);self.assertEqual(len(saved['saved']),1)
+   current=bridge.library()['extra'][0];self.assertEqual(current['cat'],'人物动态');self.assertEqual(current['source'],'https://example.com/photo.jpg')
+   self.assertEqual(self.request('POST','/api/web-scan',{'urls':['https://example.com/'],'category':'../../outside'})[0],400)
 
 if __name__=='__main__':unittest.main(verbosity=2)
