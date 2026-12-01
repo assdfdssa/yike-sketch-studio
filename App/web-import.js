@@ -62,7 +62,7 @@ $('webUse').onclick=async()=>{
   for(const item of webImport.items.filter(x=>webImport.selected.has(x.id))){
    try{await loadImage(item.src);if(!state.local.some(x=>x.id===item.id))state.local.push({...item,cat:$('webCategory').value});ids.push(item.id);added++}catch{failed++}
   }
-  if(added){state.cat='所有';changeSource('my-local');updateCollectionLabels();state.selected=new Set(ids);render();$('webDialog').close();toast(`已加入 ${added} 张网页参考，点击“开始练习”即可。`+(failed?` ${failed} 张无法读取。`:''))}
+  if(added){if($('folderDialog').open)$('folderDialog').close();state.cat='所有';changeSource('my-local');updateCollectionLabels();state.selected=new Set(ids);render();$('webDialog').close();toast(`已加入 ${added} 张网页参考，点击“开始练习”即可。`+(failed?` ${failed} 张无法读取。`:''))}
   else webStatus('选中图片未能加载，可重试或换一个地址。');
  }finally{webImport.busy=false;webSelection()}
 };

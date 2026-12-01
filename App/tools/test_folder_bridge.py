@@ -64,5 +64,14 @@ class FolderBridgeTests(unittest.TestCase):
    status,saved=self.request('POST','/api/web-save',{'ids':[item['id']],'category':'人物动态'});self.assertEqual(status,200);self.assertEqual(len(saved['saved']),1)
    current=bridge.library()['extra'][0];self.assertEqual(current['cat'],'人物动态');self.assertEqual(current['source'],'https://example.com/photo.jpg')
    self.assertEqual(self.request('POST','/api/web-scan',{'urls':['https://example.com/'],'category':'../../outside'})[0],400)
+ def test_category_changes_persist_without_moving_originals(self):
+  bridge.library()
+  status,result=self.request('POST','/api/classify',{'ids':['master-1'],'category':'人物动态'})
+  self.assertEqual(status,200);self.assertEqual(result['count'],1)
+  self.assertTrue(self.original.exists())
+  self.assertEqual(bridge.library()['collections']['MASTERPIECES'][0]['cat'],'人物动态')
+  self.assertEqual(json.loads((bridge.APP/'image-categories.json').read_text(encoding='utf8'))['master-1'],'人物动态')
+  self.assertEqual(self.request('POST','/api/classify',{'ids':['missing'],'category':'人物动态'})[0],400)
+  self.assertEqual(self.request('POST','/api/classify',{'ids':['master-1'],'category':'../../outside'})[0],400)
 
 if __name__=='__main__':unittest.main(verbosity=2)

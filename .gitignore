@@ -2,6 +2,7 @@
 App/.runtime/
 App/file-index.json
 App/file-overrides.json
+App/image-categories.json
 App/user-catalog.js
 Pictures/我的参考图/*
 !Pictures/我的参考图/.gitkeep

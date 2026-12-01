@@ -87,6 +87,10 @@ def library(persist=False):
             extra.append(item);registry[ident]=resolved
         missing=[{'id':item['id'],'title':item['title'],'path':str(path)} for _,item,path,_ in pending.values()]
         REGISTRY.clear();REGISTRY.update(registry)
+        labels_path=APP/'image-categories.json'
+        labels=json.loads(labels_path.read_text(encoding='utf-8')) if labels_path.exists() else {}
+        for item in [item for items in groups.values() for item in items]+extra:
+            if labels.get(item['id']) in CATEGORIES:item['cat']=labels[item['id']]
         if persist:
             index_path.write_text(json.dumps(index,ensure_ascii=False,indent=2),encoding='utf-8')
             overrides_path.write_text(json.dumps(overrides,ensure_ascii=False,indent=2),encoding='utf-8')
@@ -161,6 +165,16 @@ class Handler(BaseHTTPRequestHandler):
             if route=='/api/open-folder':return self.json({'ok':True,'path':open_folder(data.get('key'))})
             if route=='/api/reveal':return self.json({'ok':True,'path':reveal_image(data.get('id'))})
             if route=='/api/refresh':return self.json(library(persist=True))
+            if route=='/api/classify':
+                ids=data.get('ids');category=data.get('category')
+                if not isinstance(category,str) or category not in CATEGORIES:raise ValueError('请选择有效分类')
+                if not isinstance(ids,list) or not 1<=len(ids)<=200 or any(not isinstance(x,str) or x not in REGISTRY for x in ids):raise ValueError('请选择已登记的本地图片，临时图片可在导入时分类')
+                with LOCK:
+                    target=APP/'image-categories.json'
+                    labels=json.loads(target.read_text(encoding='utf-8')) if target.exists() else {}
+                    labels.update({ident:category for ident in ids})
+                    temp=target.with_suffix('.json.tmp');temp.write_text(json.dumps(labels,ensure_ascii=False,indent=2),encoding='utf-8');temp.replace(target)
+                return self.json({'ok':True,'count':len(ids)})
             if route=='/api/stop':
                 self.json({'ok':True});threading.Thread(target=self.server.shutdown,daemon=True).start();return
             return self.json({'error':'未知操作'},404)
