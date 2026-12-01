@@ -1,0 +1,27 @@
+# Local service, private reference additions and machine-specific paths
+App/.runtime/
+App/file-index.json
+App/file-overrides.json
+App/user-catalog.js
+Pictures/我的参考图/*
+!Pictures/我的参考图/.gitkeep
+__pycache__/
+*.pyc
+*.part
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Earlier packages and diagnostic downloads are retained locally
+App/历史版本/
+App/历史工具/
+App/迁移记录.md
+App/验证结果.json
+App/tools/upgrade.py
+App/tools/upgrade_folders.py
+App/tools/*probe.json
+App/tools/world-art/metadata/
+
+# Publishing workspace is not part of the application
+发布准备/

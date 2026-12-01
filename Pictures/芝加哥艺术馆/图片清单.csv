@@ -1,0 +1,74 @@
+﻿cat,artwork_id,title,artist,date,source,mirror_dataset,width,height,sha256
+人物动态,111164,Green and Blue: The Dancer,"James McNeill Whistler
+American, 1834-1903",c. 1893,https://www.artic.edu/artworks/111164,https://huggingface.co/datasets/bruel/aic-artworks,512,760,3d65eb3177575f64e62130a1be2b18eabe7fa70b5c6fa2c73c82886862b8a547
+人物动态,74169,Standing Figure Leaning on a Staff,"Piero di Cosimo
+Italian, 1462-1521",c. 1510,https://www.artic.edu/artworks/74169,https://huggingface.co/datasets/bruel/aic-artworks,512,884,281cdf6a67a1a9dc18d071d22422b7eace7aa13d131ed09ef7490e4b97c4e64f
+人物动态,24548,Shiva as Lord of the Dance (Nataraja),"India
+Tamil Nadu","Chola period, about 10th/11th century",https://www.artic.edu/artworks/24548,https://huggingface.co/datasets/bruel/aic-artworks,512,574,ace4b72743c7bce6baf40a60fbd7dc7a38fcb9f5cf3e53f64c65caa1d5b5fdfd
+人物动态,19148,Standing Figure of a Woman,"Torii Kiyomasu I
+Japanese, active c. 1704–18 (?)",c. 1715,https://www.artic.edu/artworks/19148,https://huggingface.co/datasets/bruel/aic-artworks,512,934,e6e291ba09aa3bb9e8e4f4f1ea40ab2afc65067988ab8ab2ff12301ae365066a
+人物动态,9148,Ballet Dancers,"Henri de Toulouse-Lautrec (French, 1864–1901)",1885–86,https://www.artic.edu/artworks/9148,https://huggingface.co/datasets/bruel/aic-artworks,512,517,4f93b6dfbe2c4ef0e5eedf43a50e72422dfd36942a0b073a9966e3f9d3bd7148
+肖像与表情,80607,Self-Portrait,"Vincent van Gogh (Dutch, 1853–1890)",1887,https://www.artic.edu/artworks/80607,https://huggingface.co/datasets/bruel/aic-artworks,512,653,cc055e66cbffb569f39e13d2a6a62b455d8daece34ec0ecbf53dcae644aee914
+肖像与表情,11,Self-Portrait,"Walter Shirlaw (American, 1838–1909)",1878,https://www.artic.edu/artworks/11,https://huggingface.co/datasets/bruel/aic-artworks,512,669,7de4085dee401c066a3356a80bfa8f546ccb98d717c84b5944728513d65ed164
+肖像与表情,8958,Arrangement in Flesh Color and Brown: Portrait of Arthur Jerome Eddy,"James McNeill Whistler (American, 1834–1903)",1894,https://www.artic.edu/artworks/8958,https://huggingface.co/datasets/bruel/aic-artworks,512,1164,4e020686609a7a6dce189daf433923a15270ae273f306312dfae7f910be34ffc
+肖像与表情,31285,Portrait of Mary Adeline Williams,"Thomas Eakins (American, 1844–1916)",1899,https://www.artic.edu/artworks/31285,https://huggingface.co/datasets/bruel/aic-artworks,512,615,a56751df50aa6bee6c102f52c89050fe5abeba114afc05f28a608b1f2ad966ea
+肖像与表情,93900,Portrait of a Man in Costume,"Jean-Honoré Fragonard (French, 1732–1806)",c. 1767–68,https://www.artic.edu/artworks/93900,https://huggingface.co/datasets/bruel/aic-artworks,512,633,ff9424f208cb8ee25938be2dd6882f6191a634a11641e1020c445ce712e8a616
+手部,66434,Georgia O'Keeffe—Hands and Thimble,"Alfred Stieglitz
+American, 1864–1946",1919,https://www.artic.edu/artworks/66434,https://huggingface.co/datasets/bruel/aic-artworks,512,629,b69882b1f35c07261b5542685a73baca987371e36fbfffd6cbf80e4cd8f6c19b
+手部,66427,Georgia O'Keeffe—Hand,"Alfred Stieglitz
+American, 1864–1946",1918,https://www.artic.edu/artworks/66427,https://huggingface.co/datasets/bruel/aic-artworks,512,631,42d5c8a7b414a8f24ee8e07502e9477904c3e50aa156da4691ff429e9fe32862
+手部,66459,Georgia O'Keeffe—Hands,"Alfred Stieglitz
+American, 1864–1946",1920/22,https://www.artic.edu/artworks/66459,https://huggingface.co/datasets/links-ads/artic-dataset,843,662,1e5df57be65c268464044368b2a3b765f65402241ad681b66fc59eba71ab8c51
+手部,95634,Left Hand of Moses,"After Michelangelo Buonarroti
+Italian, 1475-1564",1725/30,https://www.artic.edu/artworks/95634,https://huggingface.co/datasets/bruel/aic-artworks,512,353,72085b9fb656b0413e788844d0ef6c19ea515b6b44825dc173e4f070c589795b
+手部,114932,"Upraised Right Hand, with Palm Facing Outward: Study for Saint Peter","Raffaello Sanzio, called Raphael
+Italian, 1483-1520",1518/20,https://www.artic.edu/artworks/114932,https://huggingface.co/datasets/bruel/aic-artworks,512,748,c783902f575c6352266648d8f9a41555bd1b104a693ca489344229f666aca41f
+足部,66438,Georgia O'Keeffe - Feet,"Alfred Stieglitz
+American, 1864–1946",1918,https://www.artic.edu/artworks/66438,https://huggingface.co/datasets/bruel/aic-artworks,512,645,93e9445923be1c617728f1ed262342bbcf457c33a11957e9de55542b0b6553a2
+足部,7231,Sketches of Legs and Feet,"John Singer Sargent
+American, 1856-1925",1917/21,https://www.artic.edu/artworks/7231,https://huggingface.co/datasets/bruel/aic-artworks,512,397,25f11b143dcf085c7046178b1484dd587541cf244bc99ebb194a411ec37e4066
+足部,81705,Legs and Feet of Male Nude,"Possibly after Michelangelo Buonarroti
+Italian, 1475-1564",1812/50,https://www.artic.edu/artworks/81705,https://huggingface.co/datasets/bruel/aic-artworks,512,866,52e6b6c4920c0324a5dbc218c922b846b56bec5dfe9fa2906793eb84ad25637f
+足部,52741,After the Bath (Woman Drying Her Feet),"Edgar Degas
+French, 1834-1917",c. 1900,https://www.artic.edu/artworks/52741,https://huggingface.co/datasets/bruel/aic-artworks,512,697,0aab0e322c276148872f1b68294a9ca55ba74cfe9a571044eced4dcd123da2df
+足部,14357,"Sketch of Man on Horseback, with Separate Sketch of his Right Foot","Pierre Lenfant
+French, 1704-1787",n.d.,https://www.artic.edu/artworks/14357,https://huggingface.co/datasets/bruel/aic-artworks,512,808,f8bab863663e52f131fbc22ed907ef1c37d17615ef296781a6f82e49d864603f
+动物,51541,Prancing Horse,"Follower of Jean Louis André Théodore Géricault (French, 1791–1824)",1808–12,https://www.artic.edu/artworks/51541,https://huggingface.co/datasets/bruel/aic-artworks,512,334,111348bba1b035f2c2949676a58869c57f6ed8b428b833ae7fe28f3be29bd9fb
+动物,70989,Lion,"Rosa Bonheur (French, 1822–1899)",c. 1880,https://www.artic.edu/artworks/70989,https://huggingface.co/datasets/bruel/aic-artworks,512,422,d2c74f0f2a4ba347e754a19f9cc0d90b4ab55c9f2de9c252de847355bf711ec7
+动物,9372,The Large Cat,"Cornelis Visscher 
+Dutch, c. 1629-1658",1657,https://www.artic.edu/artworks/9372,https://huggingface.co/datasets/bruel/aic-artworks,512,394,69f08616b90dd3c2b0bb98071d43f27617e0c88d8f0b7ef8d26cfacf07d68838
+动物,81469,"Cat Playing with a Toy Butterfly, from the series ""Thirty-six Pictures of Birds (Sanjuroku kinzoku)""","Totoya Hokkei
+Japanese, 1780–1850",1828,https://www.artic.edu/artworks/81469,https://huggingface.co/datasets/bruel/aic-artworks,512,613,eab368e6f475421b38927aff96541494a2811dffbc22afab8d240e1c2cf4f8a4
+动物,76881,The Greedy Dog,"India
+Attributed to Farrukh Chela (active 1580-1604)","Mughal dynasty (1526-1857), late 16th century",https://www.artic.edu/artworks/76881,https://huggingface.co/datasets/bruel/aic-artworks,512,804,d957421d1d1878dab6e1ece1e9fb19dca810508cb4ba4fb541178c45ff7b5e9c
+静物与器物,21682,Still Life,"Pieter Claesz (Dutch, 1596/97–1660)",c. 1625,https://www.artic.edu/artworks/21682,https://huggingface.co/datasets/links-ads/artic-dataset,843,517,7f3d3487fdd1798ffa0734ad3967cf0c6ffe19406a1abf586fe3f936d7520927
+静物与器物,153797,Still Life: Wood Tankard and Metal Pitcher,"Paul Gauguin (French, 1848–1903)",1880,https://www.artic.edu/artworks/153797,https://huggingface.co/datasets/bruel/aic-artworks,512,426,199545d253eb5d132f44ba04a49c35f539c9974d142572ab1f7c9dd30995aa5e
+静物与器物,75507,Still Life: Corner of a Table,"Henri Fantin-Latour (French, 1836–1904)",1873,https://www.artic.edu/artworks/75507,https://huggingface.co/datasets/bruel/aic-artworks,512,392,2ff473e8ac77ec7eead5730a540a4d49797ed5e1c95409cafff1739b17964429
+静物与器物,73216,"Plum Vase (Maebyeong) with Clouds, Cranes, and Children Motifs",Korea,"Goryeo dynasty (918–1392), late 12th century",https://www.artic.edu/artworks/73216,https://huggingface.co/datasets/bruel/aic-artworks,512,640,645b6bdec3b31a00fe2ab6a9f1ec45d35946351d3e46ca64877469483722f55d
+静物与器物,102295,Pitcher,"Design attributed to Edward C. Moore (American, 1827–1891)
+Tiffany and Company (American, founded 1837)
+New York",1878,https://www.artic.edu/artworks/102295,https://huggingface.co/datasets/bruel/aic-artworks,512,683,1188b8a083793c36ae188e7cd380356a9e74ffe8e65aefb6a985a44363073f41
+风景与自然,146701,Mountain Brook,"Albert Bierstadt (American, born Solingen, Prussia, now Germany, 1830–1902)",1863,https://www.artic.edu/artworks/146701,https://huggingface.co/datasets/bruel/aic-artworks,512,629,7597dd48a3fba6fd7b2ef37c75c083fde3f2841eaa2833a713a25ce3dc0dc3cb
+风景与自然,68388,Catskill Mountains,"George Inness (American, 1825–1894)",1870,https://www.artic.edu/artworks/68388,https://huggingface.co/datasets/bruel/aic-artworks,512,340,4e1d1cc2296ea79410d5df6b516106892ecbb4d08d0bcc9cc71d41f49017e796
+风景与自然,95654,Near the Lake,"Pierre-Auguste Renoir (French, 1841–1919)",1879–80,https://www.artic.edu/artworks/95654,https://huggingface.co/datasets/bruel/aic-artworks,512,428,1219259b881881ca77042918b53084298ffc31eadfc713b962bf05f7fb7b352f
+风景与自然,874,Landscape,"Jean Charles Cazin (French, 1841–1901)",c. 1895,https://www.artic.edu/artworks/874,https://huggingface.co/datasets/bruel/aic-artworks,512,407,32a5ba3be949e9b8192e87deebcca8ceb86ea6797e7321b09a67bc5bbc5bee2e
+风景与自然,110767,Mountain Landscape,"Attributed to Joos de Momper, II (Flemish, 1564–1635)",c. 1610,https://www.artic.edu/artworks/110767,https://huggingface.co/datasets/bruel/aic-artworks,512,273,5e0db4f65cac890049a17ae72549fde1669ff25aea369deb21b2e23c512ac969
+建筑与街景,20684,Paris Street; Rainy Day,"Gustave Caillebotte (French, 1848–1894)",1877,https://www.artic.edu/artworks/20684,https://huggingface.co/datasets/bruel/aic-artworks,512,397,ba47a65516633b07d886d03288f3058f9bbb2a8e0238f1d1b70da6285fb65347
+建筑与街景,16544,"Charing Cross Bridge, London","Claude Monet (French, 1840–1926)",1901,https://www.artic.edu/artworks/16544,https://huggingface.co/datasets/links-ads/artic-dataset,843,589,104c06e9d8bd0f99899c3c9dc04242218be4401187f37102de732ed3611ee9e8
+建筑与街景,16545,Brooklyn Bridge,"Henry Ward Ranger
+American, 1858–1916",1899,https://www.artic.edu/artworks/16545,https://huggingface.co/datasets/links-ads/artic-dataset,843,652,9aa5afa98aa760283a4aaad1c7953f0858a32a8f6e2cb1eb48dcff1ee322d59f
+建筑与街景,81561,Street in Moret,"Alfred Sisley (British, active in France, 1839–1899)",c. 1890,https://www.artic.edu/artworks/81561,https://huggingface.co/datasets/links-ads/artic-dataset,843,673,ee6b96842c8591626cee29baa90f3e966215843ec4e140cd98e0f60f140a08c1
+建筑与街景,57048,The Old Temple,"Hubert Robert (French, 1733-1808)",1787/88,https://www.artic.edu/artworks/57048,https://huggingface.co/datasets/bruel/aic-artworks,512,592,3e6716cdd8b63a617241de352449e5c626f239b8d9bc0f31219e40243b6441cc
+植物与花卉,16617,Chrysanthemums,"Pierre-Auguste Renoir (French, 1841–1919)",1881–82,https://www.artic.edu/artworks/16617,https://huggingface.co/datasets/bruel/aic-artworks,512,426,34171294ee1e0623dd67e51eec67f58660965065bfe19099a66a6e9b8e8cb7f1
+植物与花卉,25110,"Chrysanthemum and Horsefly, from an untitled series of Large Flowers","Katsushika Hokusai 葛飾 北斎 
+Japanese, 1760-1849",c. 1831–33,https://www.artic.edu/artworks/25110,https://huggingface.co/datasets/bruel/aic-artworks,512,352,da063320e376565c23fc476625ca5c5d4e5dfff505be26d44c3575ef20035729
+植物与花卉,32276,"Iris and Grasshopper, from an untitled series of large flowers","Katsushika Hokusai 葛飾 北斎
+Japanese, 1760-1849",c. 1833/34,https://www.artic.edu/artworks/32276,https://huggingface.co/datasets/links-ads/artic-dataset,843,576,8182b43c89f1334bd9ed889ba202d39b08097fd440872c4a7c1acdcf4434fba9
+植物与花卉,94240,Flowers: Poppies and Daisies,"Odilon Redon (French, 1840–1916)",c. 1867,https://www.artic.edu/artworks/94240,https://huggingface.co/datasets/bruel/aic-artworks,512,407,c92d3ab9bf588186a6ae9e8a4c4439e730d8c3749bb4cf7a26344e3a40b54412
+植物与花卉,14817,Flowers,"Julian Alden Weir
+American, 1852-1919",1880,https://www.artic.edu/artworks/14817,https://huggingface.co/datasets/bruel/aic-artworks,512,606,f213d698f2a5e0b80776d3c0b49bbe18d2841a1226b5d1fca3b232ff2236dba1
+雕塑与形体,73413,Bust of a Youth (Saint John the Baptist),"Francesco Mochi (Italian, 1580–1654)",1630-40,https://www.artic.edu/artworks/73413,https://huggingface.co/datasets/bruel/aic-artworks,512,640,989229d9ca5500b7e5e7d59f9f118e46d36a3e7beb38d2e55056bb09b8de98ff
+雕塑与形体,102591,Bust of Paris,"Antonio Canova (Italian, 1757–1822)",1809,https://www.artic.edu/artworks/102591,https://huggingface.co/datasets/bruel/aic-artworks,512,683,dc2cff1183992896f83073e66c71373cf1ac850d496eac6f1f5e4e5ab9226964
+雕塑与形体,454,Statuette of a Seated Girl,Greek; Athens,330-320 BCE,https://www.artic.edu/artworks/454,https://huggingface.co/datasets/bruel/aic-artworks,512,746,39070d0e1794090345119123bb8311572fe755687173dc1752882ae504ca465b
+雕塑与形体,52764,Statuette of Hercules,Roman,Mid–late 1st century,https://www.artic.edu/artworks/52764,https://huggingface.co/datasets/bruel/aic-artworks,512,727,b33ca80cf2456631722997df2da848b6161eb2c746a56891e12f37ef726bc843
+雕塑与形体,61600,Statue of the Aphrodite of Knidos,Roman,2nd century,https://www.artic.edu/artworks/61600,https://huggingface.co/datasets/bruel/aic-artworks,512,682,b31cfe65c05408a0be1867c6e261c1d285b3aa8a9505ed1681e8464caa9034cf
